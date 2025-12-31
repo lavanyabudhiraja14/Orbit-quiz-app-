@@ -1,0 +1,161 @@
+/* Reset + base */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  }
+  body {
+    min-height: 100vh;
+    margin: 0;
+  
+    background: linear-gradient(
+      180deg,
+      #c2d9f4 0%,
+      #b4d8f0 100%
+    );
+  
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  
+    font-family: "Inter", "Segoe UI", sans-serif;
+    color: #0f172a;
+  }
+  
+  
+
+  .container {
+    width: 100%;
+    max-width: 420px;
+    padding: 2.4rem 2rem;
+  
+    background: rgba(255, 255, 255, 0.55);
+    backdrop-filter: blur(18px);
+  
+    border-radius: 24px;
+  
+    
+  
+    box-shadow:
+      0 0 0 1px rgba(255,255,255,0.6),
+      0 20px 40px rgba(193, 210, 248, 0.648),
+      0 0 30px rgba(255,255,255,0.9);
+  
+    text-align: center;
+  }
+  
+  
+  .container h1 {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #0f172a;;
+    margin-bottom: 1.2rem;
+  }
+  
+      
+  
+  /* Question text */
+  #question-text {
+    margin-bottom: 1.2rem;
+    font-size: 1.1rem;
+    line-height: 1.5;
+    color: #334155; /* blue-gray */
+    font-weight: 600;
+  }
+  
+  /* Choices list */
+  #choices-list {
+    list-style: none;
+    margin-bottom: 1.5rem;
+  }
+  
+
+  #choices-list li {
+    background: #ffffff;
+    
+    color: #1e293b;
+  
+    padding: 0.9rem 1rem;
+    margin-bottom: 0.75rem;
+  
+    border-radius: 16px;
+    border: 1px solid #e5f0ff;
+  
+    font-size: 0.95rem;
+    cursor: pointer;
+  
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+  
+  #choices-list li:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(147, 197, 253, 0.5);
+    color: #0f172a;
+  }
+  
+  
+  button {
+    background: linear-gradient(90deg, #93c5fd, #60a5fa);
+    color: #0f172a;
+  
+    border: none;
+    border-radius: 999px;
+  
+    padding: 0.65rem 1.6rem;
+    font-weight: 600;
+  
+    cursor: pointer;
+  }
+  
+  button:hover {
+    box-shadow: 0 0 18px rgba(147, 197, 253, 0.8);
+  }
+  
+  
+
+  /* Restart button spacing */
+  #restart-btn {
+    margin-top: 1rem;
+  }
+  
+  /* Hidden utility */
+  .hidden {
+    display: none;
+  }
+  
+  /* Result text */
+  #result-container h2 {
+    margin-bottom: 0.6rem;
+  }
+  
+  #score {
+    font-size: 1.4rem;
+    font-weight: bold;
+    color: #4aa0fb;
+  }
+  #progress-container {
+    width: 100%;
+    height: 8px;
+  
+    background: rgba(255, 255, 255, 0.6);
+    backdrop-filter: blur(6px);
+  
+    border-radius: 999px;
+    overflow: hidden;
+  
+    margin-bottom: 1.6rem;
+  
+    box-shadow:
+      inset 0 0 0 1px rgba(255,255,255,0.7);
+  }
+  
+  #progress-bar {
+    height: 100%;
+    width: 0%;
+    background: linear-gradient(90deg, #a2cfff, #abc7ee);
+    transition: width 0.3s ease;
+  }
+
+      
+    
